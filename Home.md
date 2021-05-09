@@ -1,1 +1,12 @@
-Welcome to the goodwork wiki!
+Welcome to the Goodwork wiki!
+
+# What is Goodwork
+Goodwork is a simple project management and collaboration tool for all kind of teams. It is open source and MIT ([See License](https://github.com/iluminar/goodwork/blob/dev/LICENSE)) licensed. Goodwork is a self-hosted software so no dependency on anyone and only you keep your data.
+
+# Why use it
+Goodwork brings you all the component required for your project to run smoothly in one place so that you have single source of truth. Instead of using a collection of tools or service which makes everything messy and hard to find important details from stuff scattered all over the place, Goodwork organizes everything in a central place where everyone in the company knows what to do, knows where things stand and find stuff without having to ask around all the time.
+
+# How it works
+Goodwork have three main section for managing different parts of your organization ([Check details here](https://github.com/iluminar/goodwork/wiki/Overview)).
+By default there is an "Headquarter" [office](https://github.com/iluminar/goodwork/wiki/Overview#offices) for company wide communication and notice and every member of your company is part of this. You can create as many offices as you need. Then there is [teams](https://github.com/iluminar/goodwork/wiki/Overview#teams) which is a place for different departments in your company. There is also [projects](https://github.com/iluminar/goodwork/wiki/Overview#projects) which helps you manage a specific projects with people only involved in that project.
+Inside every office, team and project you will find five section. **[Task Board](https://github.com/iluminar/goodwork/wiki/Overview#task-board)** is for managing all the work needs to be done, **[Discussion Board](https://github.com/iluminar/goodwork/wiki/Overview#discussion-board)** is a place for announcement, decision and updates, **[Message Board](https://github.com/iluminar/goodwork/wiki/Overview#message-board)** is for real time chat with other members, **[Schedule](https://github.com/iluminar/goodwork/wiki/Overview#schedule)** is for posting meeting date, deadlines and milestones, **[Files](https://github.com/iluminar/goodwork/wiki/Overview#files)** is for storing documents, assets and files related to work.
